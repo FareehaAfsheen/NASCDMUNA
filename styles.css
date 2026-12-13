@@ -61,16 +61,17 @@ html{
   text-align: center;
 }
 .nascdmuna{
-    color: rgba(255, 255, 255, 0.693);
+    color: rgba(255, 255, 255, 0.808);
     text-align: center;
     font-size: 30px;
-    margin-top: 15px;
+    margin: 15px auto;
     font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    max-width: 900px;
 
 }
 .info{
-  margin: 50px;
-  padding: 50px;
+  margin-top: 3px;
+  /* padding: 50px; */
   line-height: 1.2;
   color: #ffffff90;
   text-align: center;
@@ -80,10 +81,9 @@ html{
 }
 .open_for{
     text-align: center;
-    margin: 60px;
     font-size: 20px;
     color: rgba(251, 255, 255, 0.902);
-    margin: 60px auto;
+    margin: 20px auto;
     width: fit-content;
     padding: 12px 28px ;
     border-radius: 30px;
@@ -716,6 +716,7 @@ a.contact-info:hover {
     flex-direction: column;
   }
 
+
   /* Event cards: stack the row into a column */
   .event-card {
     flex-direction: column;
@@ -738,7 +739,13 @@ a.contact-info:hover {
     grid-template-columns: 1fr;
   }
   #about, #panel, #gallery, #Contact { padding: 60px 16px; }
-.hero { padding: 100px 16px 60px; }
+  .hero { padding: 100px 16px 60px; }
+  .event-details-grid {
+    grid-template-columns: 1fr;
+  }
+  .resources-grid {
+    grid-template-columns: 1fr;
+  }
 }
 
   
